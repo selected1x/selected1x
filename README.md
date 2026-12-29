@@ -1,23 +1,23 @@
-# Yavuz Can Özata
+![Yavuz Can Özata — Python, SQL and Data Analytics](./assets/banner.jpg)
 
-I work with Python and SQL to investigate sports data, chess decisions and research literature. I’m based in Ankara, Türkiye, and interested in data operations and application support.
+[Portfolio](https://github.com/selected1x/portfolio) · [LinkedIn](https://www.linkedin.com/in/yavuzozata/) · [Project notes in Turkish](https://github.com/selected1x/portfolio/blob/main/Yavuz_Can_Ozata_Portfoy.pdf)
 
-At Scoutium, I logged football match observations. Today I’m interested in what happens after collection. Which records can be compared? What changes when we change the time window? How do we check an answer?
+I studied art history at Uşak University and recorded football match observations at Scoutium. Today I use Python and SQL to check data quality, compare player performance and organize research literature. I’m based in Ankara, Türkiye, and interested in data operations and application support.
 
-[Browse my portfolio](https://github.com/selected1x/portfolio) · [Run a Python and SQL example](https://github.com/selected1x/portfolio/tree/main/match-form-sql)
+**[Start with Match Form SQL](https://github.com/selected1x/portfolio/tree/main/match-form-sql)**  
+How much does a team’s recent form change when you look at ten games instead of five? This small example shows how the two samples overlap. It runs with the Python standard library and includes four tests.
 
-## Independent projects
+## Selected projects
 
-| Project | Question | Work so far |
-| --- | --- | --- |
-| [MatchLab](https://github.com/selected1x/portfolio/tree/main/matchlab) | How much does the observation window change a form comparison? | Imported 238,858 historical football matches into SQLite. Developing NBA player and team comparisons across 5, 10, 15, 20 and 50 games. |
-| [NOESIS](https://github.com/selected1x/portfolio/tree/main/noesis) | How often does a model predict the move a player actually made? | Processed 459,652 move observations from an initial 5,400 completed games. Used player-level splits and top-1 and top-3 evaluation in subsequent experiments. |
-| [LiteratureLab](https://github.com/selected1x/portfolio/tree/main/literaturelab) | How complete is a collection of research records? | Collected titles, abstracts and PDF links. Tracked duplicate entries and missing fields across search results. |
+**[MatchLab](https://github.com/selected1x/portfolio/tree/main/matchlab) · Sports analytics**  
+I imported **238,858 football matches** into SQLite. For basketball, I’m building comparisons of NBA players and teams over windows ranging from 5 to 50 games.
 
-## Tools
+**[NOESIS](https://github.com/selected1x/portfolio/tree/main/noesis) · Chess and machine learning**  
+Can a model predict the move a player actually chose? I processed **459,652 moves** from 5,400 completed games. In later experiments, I kept players in separate training and evaluation groups.
 
-Python · SQL · SQLite · Streamlit · CSV · APIs
+**[LiteratureLab](https://github.com/selected1x/portfolio/tree/main/literaturelab) · Research automation**  
+I built a workflow to flag duplicate records, identify missing abstracts and track PDF links. The demo uses two fictional records to show how review decisions carry through to an Excel export.
 
-I studied art history at Uşak University. I also write about cinema, visual culture and philosophy in Turkish.
+**Tools** · Python · SQL · SQLite · Streamlit · CSV · APIs
 
-[Connect on LinkedIn](https://www.linkedin.com/in/yavuzozata/)
+I also write in Turkish about cinema, visual culture and philosophy.
