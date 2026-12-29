@@ -2,7 +2,7 @@
 
 [Portfolio](https://github.com/selected1x/portfolio) · [LinkedIn](https://www.linkedin.com/in/yavuzozata/) · [Project notes in Turkish](https://github.com/selected1x/portfolio/blob/main/Yavuz_Can_Ozata_Portfoy.pdf)
 
-I studied art history& SOCIOLOGY at EGE UNIVERSITY  and recorded football match observations at Scoutium. Today I use Python and SQL to check data quality, compare player performance and organize research literature. I’m based in Ankara, Türkiye, and interested in data operations and application support.
+I studied art history & sociology at Ege University and recorded football match observations at Scoutium. Today I use Python and SQL to check data quality, compare player performance and organize research literature. I’m based in Ankara, Türkiye, and interested in data operations and application support.
 
 **[Start with Match Form SQL](https://github.com/selected1x/portfolio/tree/main/match-form-sql)**  
 How much does a team’s recent form change when you look at ten games instead of five? This small example shows how the two samples overlap. It runs with the Python standard library and includes four tests.
